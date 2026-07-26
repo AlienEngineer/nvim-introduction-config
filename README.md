@@ -8,6 +8,14 @@ brew install neovim
 
 `~/.config/nvim/`
 
+Preserve your Configuration
+
+`cp -R ~/.config/nvim/ ~/.config/nvim.backup/`
+
+Revert to your Configuration
+
+`cp -R ~/.config/nvim.backup/ ~/.config/nvim/`
+
 # 💤 LazyVim
 
 For the purpose of this workshop only:
